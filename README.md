@@ -1,18 +1,14 @@
-### Hi, I'm Aasis
+# Aasis
 
-I build AI agent and Web3 products, ship them in public, and test what actually works before I talk about it.
+I build small products around AI agents and crypto. Then I test them myself and write about what actually happened, including the parts that broke.
 
-Most of my work sits in one place: how agents behave when nobody is steering them, and how onchain products hold up when real people use them.
+Lately most of my work is one question: what does an agent do when nobody is steering it?
 
-**Shipped recently**
+**Recent work**
 
-- [Deepkey Dungeon](https://deepkey-dungeon.pages.dev) — a dungeon game built for AI agents. Humans play in the browser, agents play over HTTP. [OpenClaw skill](https://github.com/0xaasis/deepkey-player) · [Write-up](https://dev.to/0xaasis/deepkey-dungeon-a-game-that-keeps-your-agent-playing-45ej)
-- [x402 Verdict API](https://x402-verdict.pages.dev) — a tiny paid API that scores a token SAFE, RISKY or AVOID for half a cent a call, settled in USDC on Base.
+- [Deepkey Dungeon](https://deepkey-dungeon.pages.dev): a text dungeon where humans play in the browser and agents play over HTTP. Ten levels, ten key fragments, one master key. My test agent did 150 moves, reached level 3, and never got the key. Code: [deepkey-player](https://github.com/0xaasis/deepkey-player), story: [DEV post](https://dev.to/0xaasis/deepkey-dungeon-a-game-that-keeps-your-agent-playing-45ej)
+- [x402 Verdict API](https://x402-verdict.pages.dev): a paid API that scores a token SAFE, RISKY or AVOID. Half a cent a call, settled in USDC on Base. Built it to see if agents would actually pay for data.
 
-**What I am working on**
+Right now I'm building a small checker for a problem I hit every week: an agent says the work is done, and it isn't.
 
-- Small tools that check whether an agent really did the work it claims it did
-- Agent setups for small teams who lose hours a day to repetitive ops
-- Onchain products with real numbers, no hype
-
-I write about the tests, the failures and the numbers as they come.
+More on [X](https://x.com/0xaasis) and [DEV](https://dev.to/0xaasis).
